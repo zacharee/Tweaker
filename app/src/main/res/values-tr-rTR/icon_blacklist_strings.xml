@@ -79,7 +79,7 @@ category_icon_blacklist_lg</string>
     <string name="icon_blacklist_private_mode">Gizli mod</string>
     <string name="icon_blacklist_powersavingmode">Güç Tasarruf Modu</string>
     <string name="icon_blacklist_earphone">Kulaklık</string>
-    <string name="icon_blacklist_unicom_call">Unicom Call</string>
+    <string name="icon_blacklist_unicom_call">Unicom Araması</string>
     <string name="icon_blacklist_volte_call">VoLTE Araması</string>
     <string name="icon_blacklist_eyes_protect">Göz Koruma</string>
     <string name="icon_blacklist_mikey">MiKey</string>
