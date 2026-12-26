@@ -12,7 +12,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import com.google.accompanist.themeadapter.material3.Mdc3Theme
+import com.zacharee1.systemuituner.compose.preferences.AppTheme
 import com.zacharee1.systemuituner.compose.preferences.BasePreference
 import com.zacharee1.systemuituner.compose.preferences.BaseSettingsPreference
 import com.zacharee1.systemuituner.compose.preferences.PreferenceItem
@@ -36,7 +36,7 @@ class ComposeTest : ComponentActivity() {
                 forceEnableAll || it.visible()
             }
 
-            Mdc3Theme {
+            AppTheme {
                 Surface {
                     LazyColumn(
                         modifier = Modifier,

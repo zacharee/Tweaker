@@ -1,50 +1,49 @@
 [versions]
-accompanistVersion = "0.34.0"
-activityComposeVersion = "1.8.2"
+accompanistVersion = "0.37.3"
+activityComposeVersion = "1.13.0"
 androidExpandabletextview = "74f653343d"
-androidGradlePlugin = "8.4.0-alpha09"
-animationVersion = "1.6.1"
-annotation = "1.7.1"
+androidGradlePlugin = "9.3.1"
+animationVersion = "1.12.0"
+annotation = "1.10.0"
 shizuku = "13.1.5"
-appcompat = "1.6.1"
+appcompat = "1.8.0"
 autofittextview = "0.2.1"
-billing = "6.1.0"
-bugsnagAndroid = "6.2.0"
-bugsnagAndroidGradle = "8.1.0"
+billing = "9.1.0"
+bugsnagAndroid = "6.26.1"
+bugsnagAndroidGradle = "8.2.0"
 collapsiblepreferencecategory = "75d1f8b5c5"
 colorpicker = "c300c66e93"
 composeintroslider = "d273cf5734"
-constraintlayout = "2.1.4"
+constraintlayout = "2.2.2"
 core = "5.2.2"
-coreKtx = "1.12.0"
+coreKtx = "1.19.0"
 coreVersion = "4.6.2"
-foundationVersion = "1.6.1"
-gson = "2.10.1"
-hiddenapibypass = "4.3"
+foundationVersion = "1.12.0"
+gson = "2.14.0"
+hiddenapibypass = "6.1"
 indicatorfastscroll = "1.4.0"
-kotlin = "1.9.22"
-kotlinxCoroutines = "1.8.0-RC2"
-lifecycleRuntimeKtxVersion = "2.7.0"
-material = "1.11.0"
-material3Version = "1.2.0"
+kotlin = "2.4.10"
+kotlinxCoroutines = "1.11.0"
+lifecycleRuntimeKtxVersion = "2.11.0"
+material = "1.14.0"
+material3Version = "1.4.0"
 materialVersion = "7b22984aee"
-navigationFragmentKtx = "2.7.7"
+navigationFragmentKtx = "2.9.8"
 patreonsupportersretrieval = "8436bbdbdc"
 preferenceKtx = "1.2.1"
-recyclerview = "1.3.2"
+recyclerview = "1.4.0"
 recyclerviewAnimators = "4.0.2"
 relinker = "1.4.5"
-runtimeVersion = "1.6.1"
+runtimeVersion = "1.12.0"
 seekbarpreference = "1b37341e49"
 slidingpanelayout = "1.2.0"
-systemuitunersystemsettings = "5fb952ba89"
+systemuitunersystemsettings = "8d359714d9"
 taskerpluginlibrary = "0.4.10"
-uiToolingPreviewVersion = "1.6.1"
-workRuntimeKtx = "2.9.0"
+uiToolingPreviewVersion = "1.12.0"
+workRuntimeKtx = "2.11.2"
 
 [libraries]
 accompanist-drawablepainter = { module = "com.google.accompanist:accompanist-drawablepainter", version.ref = "accompanistVersion" }
-accompanist-themeadapter-material3 = { module = "com.google.accompanist:accompanist-themeadapter-material3", version.ref = "accompanistVersion" }
 activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityComposeVersion" }
 android-expandableTextView = { module = "com.github.zacharee:Android-ExpandableTextView", version.ref = "androidExpandabletextview" }
 compose-animation = { module = "androidx.compose.animation:animation", version.ref = "animationVersion" }
@@ -67,7 +66,7 @@ gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 hiddenapibypass = { module = "org.lsposed.hiddenapibypass:hiddenapibypass", version.ref = "hiddenapibypass" }
 markwon-html = { module = "io.noties.markwon:html", version.ref = "coreVersion" }
 indicatorFastScroll = { module = "com.github.reddit:IndicatorFastScroll", version.ref = "indicatorfastscroll" }
-kotlin-stdlib-jdk8 = { module = "org.jetbrains.kotlin:kotlin-stdlib-jdk8", version.ref = "kotlin" }
+kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
 lifecycle-runtime-ktx = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtxVersion" }
@@ -94,6 +93,6 @@ zacharee-material = { module = "com.github.zacharee:material", version.ref = "ma
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
 bugsnag-android = { id = "com.bugsnag.android.gradle", version.ref = "bugsnagAndroidGradle" }
